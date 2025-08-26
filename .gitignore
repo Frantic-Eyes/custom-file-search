@@ -1,0 +1,7 @@
+Makefile
+main.c
+rimjhim.txt
+search.o
+utils.o
+searcher.exe
+main.o
